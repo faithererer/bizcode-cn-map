@@ -7,7 +7,7 @@ export default function DataControls({ onImport, onExport, onClear, onOpenManage
     };
 
     return (
-        <div className="glass-panel" style={{ padding: '1rem', marginTop: '2rem', display: 'flex', gap: '0.75rem', flexWrap: 'wrap', justifyContent: 'center', alignItems: 'center' }}>
+        <div className="glass-panel" style={{ padding: '1rem', marginBottom: '1.5rem', display: 'flex', gap: '0.75rem', flexWrap: 'wrap', justifyContent: 'center', alignItems: 'center' }}>
 
             <button onClick={onOpenManager} className="btn" style={{ backgroundColor: '#6366f1' }}>
                 <span style={{ marginRight: '0.5rem' }}>⚙️</span> 数据管理 (Preview & Paste)

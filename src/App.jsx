@@ -54,6 +54,12 @@ function App() {
       <main>
         <SearchBar value={searchTerm} onChange={setSearchTerm} />
 
+        <DataControls
+          onExport={exportData}
+          onClear={clearData}
+          onOpenManager={() => setIsManagerOpen(true)}
+        />
+
         <EntryForm onAdd={handleAddEntries} />
 
         <div style={{ margin: '1rem 0', display: 'flex', justifyContent: 'space-between', alignItems: 'center', color: '#6b7280', fontSize: '0.9rem' }}>
@@ -61,12 +67,6 @@ function App() {
         </div>
 
         <EntryList items={filteredItems} onDelete={deleteItem} onUpdate={updateItem} />
-
-        <DataControls
-          onExport={exportData}
-          onClear={clearData}
-          onOpenManager={() => setIsManagerOpen(true)}
-        />
       </main>
 
       <DataManagerModal
